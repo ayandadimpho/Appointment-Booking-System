@@ -83,6 +83,14 @@ TOTAL                         140      0   100%
 * Git
 * GitHub
 
+## How to run the tests
+
+```bash
+git clone https://github.com/ayandadimpho/Appointment-Booking-System.git
+cd Appointment-Booking-System
+pip install pytest coverage
+pytest
+
 ## Project Status
 
 **Core functionality complete**
