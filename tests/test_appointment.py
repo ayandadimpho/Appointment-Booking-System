@@ -2,6 +2,9 @@ import pytest
 import appointment
 from datetime import date, timedelta
 
+def future_date():
+        return (date.today() + timedelta(days=1)).isoformat()
+
 
 def test_create_appointment():
     new_appointment = appointment.create_appointment(
