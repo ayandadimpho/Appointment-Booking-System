@@ -6,7 +6,7 @@ from datetime import date, timedelta
 
 def future_date():
     """Return a valid appointment date for tomorrow."""
-        return (date.today() + timedelta(days=1)).isoformat()
+    return (date.today() + timedelta(days=1)).isoformat()
 
 
         def test_create_valid_appointment():
