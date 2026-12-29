@@ -1,5 +1,6 @@
 import pytest
 import appointment
+from datetime import date, timedelta
 
 
 def test_create_appointment():
